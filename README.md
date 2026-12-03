@@ -1,8 +1,8 @@
-# PCI DSS 4.0 CDE Network Descoping & Segmentation Architecture
+# PCI DSS v4.0.1 CDE Network Descoping & Segmentation Architecture
 
-[![Validate PCI DSS 4.0 CDE Network Descoping](https://github.com/SP-Kinikini/pci-cde-network-descoping/actions/workflows/validate-cde.yml/badge.svg)](https://github.com/SP-Kinikini/pci-cde-network-descoping/actions/workflows/validate-cde.yml)
+[![Validate PCI DSS v4.0.1 CDE Network Descoping](https://github.com/SP-Kinikini/pci-cde-network-descoping/actions/workflows/validate-cde.yml/badge.svg)](https://github.com/SP-Kinikini/pci-cde-network-descoping/actions/workflows/validate-cde.yml)
 
-**Reference Infrastructure-as-Code (Terraform) and Policy-as-Code validation demonstrating how network isolation and hosted payment routing reduce PCI DSS 4.0 audit scope by 90%+.**
+**Reference Infrastructure-as-Code (Terraform) and Policy-as-Code validation demonstrating how network isolation and hosted payment routing reduce PCI DSS v4.0.1 audit scope by 90%+.**
 
 > **OPSEC Notice:** All IP ranges in this repository use standardized **RFC 5737** documentation blocks (`192.0.2.0/24`, `198.51.100.0/24`, `203.0.113.0/24`) and synthetic resource identifiers.
 

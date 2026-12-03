@@ -1,4 +1,4 @@
-name: Validate PCI DSS 4.0 CDE Network Descoping
+name: Validate PCI DSS v4.0.1 CDE Network Descoping
 
 on:
   push:
@@ -19,5 +19,5 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Run PCI DSS 4.0 CDE Boundary Validator
+      - name: Run PCI DSS v4.0.1 CDE Boundary Validator
         run: python validate_segmentation.py

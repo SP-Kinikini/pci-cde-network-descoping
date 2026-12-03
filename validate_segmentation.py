@@ -4,7 +4,7 @@ from pathlib import Path
 
 
 def validate_terraform_cde(tf_path: Path) -> list[str]:
-    """Audit Terraform CDE network definitions against PCI DSS 4.0 Req 1.2 & 1.3 rules."""
+    """Audit Terraform CDE network definitions against PCI DSS v4.0.1 Req 1.2 & 1.3 rules."""
     if not tf_path.exists():
         return [f"CRITICAL: Terraform file not found at {tf_path}"]
 
@@ -46,7 +46,7 @@ def validate_terraform_cde(tf_path: Path) -> list[str]:
 
 def main():
     tf_file = Path(__file__).parent / "terraform" / "main.tf"
-    print(f"Auditing PCI DSS 4.0 Network Segmentation: {tf_file}\n")
+    print(f"Auditing PCI DSS v4.0.1 Network Segmentation: {tf_file}\n")
 
     violations = validate_terraform_cde(tf_file)
 
@@ -56,7 +56,7 @@ def main():
             print(f"  [X] {v}")
         sys.exit(1)
 
-    print("AUDIT PASSED — All PCI DSS 4.0 CDE Boundary Controls Verified:")
+    print("AUDIT PASSED — All PCI DSS v4.0.1 CDE Boundary Controls Verified:")
     print("  [✓] Zero unrestricted 0.0.0.0/0 ingress rules")
     print("  [✓] Out-of-scope Corporate VPC (192.0.2.0/24) isolated from CDE")
     print("  [✓] CDE private subnet disables public IP assignment")
